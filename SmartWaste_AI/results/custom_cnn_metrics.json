@@ -1,0 +1,21 @@
+{
+  "validation_metrics": {
+    "accuracy": 0.6031746031746031,
+    "precision_macro": 0.6043137885773772,
+    "recall_macro": 0.6330244858836681,
+    "f1_macro": 0.5645865112938929
+  },
+  "test_metrics": {
+    "accuracy": 0.6068601583113457,
+    "precision_macro": 0.6197775084742667,
+    "recall_macro": 0.6206030602941458,
+    "f1_macro": 0.5730989641271019
+  },
+  "combined_eval_loss": 1.019035422738981,
+  "evaluation_examples": 757,
+  "validation_examples": 378,
+  "test_examples": 379,
+  "architecture": "custom_cnn",
+  "device": "cpu",
+  "checkpoint_pretrained": false
+}

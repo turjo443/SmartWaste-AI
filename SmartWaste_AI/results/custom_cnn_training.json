@@ -1,0 +1,10 @@
+{
+  "architecture": "custom_cnn",
+  "epochs_run": 6,
+  "seconds": 26.06,
+  "parameters": 164446,
+  "pretrained": false,
+  "device": "cpu",
+  "image_size": 64,
+  "batch_size": 128
+}

@@ -1,0 +1,30 @@
+{
+  "source": "TrashNet (user-provided local folder or original archive)",
+  "expected_counts": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "raw_counts": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "readable_images": 2527,
+  "excluded_corrupt": 0,
+  "excluded_cross_label_duplicates": 6,
+  "excluded_same_label_duplicates": 0,
+  "usable_images": 2521,
+  "seed": 42,
+  "split_counts": {
+    "train": 1764,
+    "test": 379,
+    "validation": 378
+  }
+}

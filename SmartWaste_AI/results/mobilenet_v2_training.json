@@ -1,0 +1,10 @@
+{
+  "architecture": "mobilenet_v2",
+  "epochs_run": 2,
+  "seconds": 13.78,
+  "parameters": 2231558,
+  "pretrained": false,
+  "device": "cpu",
+  "image_size": 64,
+  "batch_size": 64
+}

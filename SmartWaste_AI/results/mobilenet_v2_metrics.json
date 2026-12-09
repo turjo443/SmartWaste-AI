@@ -1,0 +1,21 @@
+{
+  "validation_metrics": {
+    "accuracy": 0.19047619047619047,
+    "precision_macro": 0.031746031746031744,
+    "recall_macro": 0.16666666666666666,
+    "f1_macro": 0.05333333333333334
+  },
+  "test_metrics": {
+    "accuracy": 0.18997361477572558,
+    "precision_macro": 0.031662269129287594,
+    "recall_macro": 0.16666666666666666,
+    "f1_macro": 0.05321507760532151
+  },
+  "combined_eval_loss": 2.004083196742059,
+  "evaluation_examples": 757,
+  "validation_examples": 378,
+  "test_examples": 379,
+  "architecture": "mobilenet_v2",
+  "device": "cpu",
+  "checkpoint_pretrained": false
+}
